@@ -2,7 +2,7 @@
   "source": "nflverse",
   "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/tag/schedules",
   "season": 2026,
-  "updatedAt": "2026-11-29T20:30:22Z",
+  "updatedAt": "2026-11-30T08:21:04Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -2366,9 +2366,9 @@
       "time": "13:00",
       "awayTeam": "NO",
       "homeTeam": "CIN",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 9,
+      "homeScore": 19,
+      "completed": true
     },
     {
       "id": "2026_12_BAL_HOU",
@@ -2380,9 +2380,9 @@
       "time": "13:00",
       "awayTeam": "BAL",
       "homeTeam": "HOU",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 23,
+      "homeScore": 26,
+      "completed": true
     },
     {
       "id": "2026_12_NYG_IND",
@@ -2394,9 +2394,9 @@
       "time": "13:00",
       "awayTeam": "NYG",
       "homeTeam": "IND",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 34,
+      "homeScore": 30,
+      "completed": true
     },
     {
       "id": "2026_12_TEN_JAX",
@@ -2408,9 +2408,9 @@
       "time": "13:00",
       "awayTeam": "TEN",
       "homeTeam": "JAX",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 20,
+      "homeScore": 37,
+      "completed": true
     },
     {
       "id": "2026_12_NYJ_MIA",
@@ -2422,9 +2422,9 @@
       "time": "13:00",
       "awayTeam": "NYJ",
       "homeTeam": "MIA",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 23,
+      "homeScore": 12,
+      "completed": true
     },
     {
       "id": "2026_12_ATL_MIN",
@@ -2436,9 +2436,9 @@
       "time": "13:00",
       "awayTeam": "ATL",
       "homeTeam": "MIN",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 14,
+      "homeScore": 28,
+      "completed": true
     },
     {
       "id": "2026_12_NE_LAC",
@@ -2450,9 +2450,9 @@
       "time": "16:05",
       "awayTeam": "NE",
       "homeTeam": "LAC",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 35,
+      "homeScore": 10,
+      "completed": true
     },
     {
       "id": "2026_12_WAS_ARI",
@@ -2464,9 +2464,9 @@
       "time": "16:25",
       "awayTeam": "WAS",
       "homeTeam": "ARI",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 27,
+      "homeScore": 17,
+      "completed": true
     },
     {
       "id": "2026_12_SEA_SF",
@@ -2478,9 +2478,9 @@
       "time": "16:25",
       "awayTeam": "SEA",
       "homeTeam": "SF",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 17,
+      "homeScore": 20,
+      "completed": true
     },
     {
       "id": "2026_12_LV_CLE",
@@ -2492,9 +2492,9 @@
       "time": "20:20",
       "awayTeam": "LV",
       "homeTeam": "CLE",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 16,
+      "homeScore": 13,
+      "completed": true
     },
     {
       "id": "2026_12_CAR_TB",

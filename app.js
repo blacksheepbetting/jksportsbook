@@ -132,7 +132,18 @@
   function renderStories(filter = 'All') {
     const filtered = stories.filter(story => (story.type === 'story' || (story.type === 'column' && story.featureInNewsroom === true)) && (filter === 'All' || story.sport === filter));
     // The featured Horse interview already leads the homepage and On the Radar.
-    const visible = filtered.filter(story => story.id !== 'westgate-supercontest-history');
+    // Show dated stories newest first; leave undated stories after them in their existing order.
+    const visible = filtered
+      .filter(story => story.id !== 'westgate-supercontest-history')
+      .map((story, index) => ({ story, index, timestamp: Date.parse(story.publishedAt || '') }))
+      .sort((a, b) => {
+        const aHasDate = Number.isFinite(a.timestamp);
+        const bHasDate = Number.isFinite(b.timestamp);
+        if (aHasDate && bHasDate) return b.timestamp - a.timestamp || a.index - b.index;
+        if (aHasDate !== bHasDate) return aHasDate ? -1 : 1;
+        return a.index - b.index;
+      })
+      .map(({ story }) => story);
     const track = $('#stories-grid');
     track.innerHTML = visible.map(story => `<a class="story-card" href="${storyPagePath(story)}">${art(story)}<span class="category">${esc(story.sport)} / ${esc(story.category)}</span><h3>${esc(story.title)}</h3><p>${esc(story.deck)}</p><span class="meta story-card-meta">${portraitMarkup(story, "story-author-thumb")}<span class="story-card-meta-text">${esc(story.author)} &nbsp; / &nbsp; ${esc(story.readTime)}${story.publishedAt ? " &nbsp; / &nbsp; " + esc(formatPublishedDate(story.publishedAt)) : ""}</span></span></a>`).join('');
     track.scrollLeft = 0;

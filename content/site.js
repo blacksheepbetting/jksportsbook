@@ -7,12 +7,15 @@ window.JK_CONTENT = {
   showDemoPicks: true,
   // Current board for the homepage ticker. Keep these prices as recorded; they are not live market lines.
   bestBets: [
-    { poster: 'Q', selection: 'Jaguars +3' },
-    { poster: 'Q', selection: 'Saints +5.5' },
-    { poster: 'Q', selection: 'Bucs -6.5' },
     { poster: 'Horse', selection: 'Texans -2.5' },
     { poster: 'Horse', selection: 'Titans +4' },
     { poster: 'Horse', selection: 'Lions -5' },
+    { poster: 'Josh', selection: 'Browns -4' },
+    { poster: 'Josh', selection: 'Colts +6.5' },
+    { poster: 'Josh', selection: 'Metcalf TD' },
+    { poster: 'Q', selection: 'Jaguars +3' },
+    { poster: 'Q', selection: 'Saints +5.5' },
+    { poster: 'Q', selection: 'Bucs -6.5' },
     { poster: 'Bossart', selection: 'Bills -6' },
     { poster: 'Bossart', selection: 'Bears -2.5' },
     { poster: 'Bossart', selection: 'Lions -5' }

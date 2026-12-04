@@ -8,7 +8,7 @@ const JK_COLUMN_FEEDS = [
   { path: 'content/columns/bk-last-leg.json', series: 'bk-last-leg' }
 ];
 
-window.JK_EDITOR_READY = fetch('content/editor.json?v=site-cleanup-20261113', { cache: 'no-store' })
+window.JK_EDITOR_READY = fetch('content/editor.json?v=best-bets-20261204', { cache: 'no-store' })
   .then(response => response.ok ? response.json() : {})
   .then(async editor => {
     const content = window.JK_CONTENT;

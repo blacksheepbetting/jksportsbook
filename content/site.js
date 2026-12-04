@@ -28,9 +28,9 @@ window.JK_CONTENT = {
     title: 'The JKSPORTSBOOK Podcast',
     spotifyUrl: '',
     appleUrl: '',
-    youtubeUrl: 'https://www.youtube.com/watch?v=DpiVE8BMugk',
+    youtubeUrl: 'https://www.youtube.com/watch?v=Q8Sn4mlnD7U',
     episodes: [
-      { id: 'current-episode', title: 'NFL Week 10 Podcast ft. Shaun Weiss', number: 'NFL WEEK 10', duration: 'YouTube', description: 'Shaun Weiss joins the show for our NFL Week 10 episode.', videoUrl: 'https://www.youtube.com/embed/DpiVE8BMugk', thumbnailUrl: 'https://i.ytimg.com/vi/DpiVE8BMugk/hqdefault.jpg', listenUrl: 'https://www.youtube.com/watch?v=DpiVE8BMugk' }
+      { id: 'current-episode', title: 'NFL Week 13 Podcast', number: 'NFL WEEK 13', duration: 'YouTube', description: 'The JKSPORTSBOOK crew breaks down Week 13 in the NFL.', videoUrl: 'https://www.youtube.com/embed/Q8Sn4mlnD7U', thumbnailUrl: 'https://i.ytimg.com/vi/Q8Sn4mlnD7U/hqdefault.jpg', listenUrl: 'https://www.youtube.com/watch?v=Q8Sn4mlnD7U' }
     ]
     // Add future episodes at the beginning of this list.
   },

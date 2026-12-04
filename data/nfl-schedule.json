@@ -2,7 +2,7 @@
   "source": "nflverse",
   "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/tag/schedules",
   "season": 2026,
-  "updatedAt": "2026-12-03T07:18:52Z",
+  "updatedAt": "2026-12-04T07:55:38Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -2520,9 +2520,9 @@
       "time": "20:15",
       "awayTeam": "KC",
       "homeTeam": "LA",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 17,
+      "homeScore": 10,
+      "completed": true
     },
     {
       "id": "2026_13_DET_ATL",

@@ -97,17 +97,17 @@
     {
       "poster": "Horse",
       "personalityId": "the-horse",
-      "selection": "Seahawks +3"
+      "selection": "Texans -2.5"
     },
     {
       "poster": "Horse",
       "personalityId": "the-horse",
-      "selection": "Vikings -7"
+      "selection": "Titans +4"
     },
     {
       "poster": "Horse",
       "personalityId": "the-horse",
-      "selection": "Packers +2.5"
+      "selection": "Lions -5"
     },
     {
       "poster": "Josh",
@@ -123,15 +123,30 @@
     },
     {
       "poster": "Q",
-      "selection": "Packers ML"
+      "selection": "Jaguars +3"
     },
     {
       "poster": "Q",
-      "selection": "Patriots ML"
+      "selection": "Saints +5.5"
     },
     {
       "poster": "Q",
-      "selection": "Dolphins ML"
+      "selection": "Bucs -6.5"
+    },
+    {
+      "poster": "Bossart",
+      "personalityId": "ryan-bossart",
+      "selection": "Bills -6"
+    },
+    {
+      "poster": "Bossart",
+      "personalityId": "ryan-bossart",
+      "selection": "Bears -2.5"
+    },
+    {
+      "poster": "Bossart",
+      "personalityId": "ryan-bossart",
+      "selection": "Lions -5"
     }
   ],
   "radarStoryIds": [

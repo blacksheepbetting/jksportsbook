@@ -8,7 +8,11 @@ A black and yellow sports publication: original stories, columns, podcasts, and 
 
 ## NBA matchup ticker
 
-`data/nba-schedule.json` is refreshed alongside the NFL schedule every six hours by GitHub Actions. The matchup strip shows upcoming NBA games and tipoff times in ET, without odds. Its schedule snapshot comes from NBA’s public schedule CDN and may need adjustment if that feed changes.
+`data/nba-schedule.json` is refreshed alongside the NFL schedule every six hours by GitHub Actions. The matchup strip shows upcoming NBA games and tipoff times in ET, without odds. Its snapshot comes from NBA’s public schedule CDN.
+
+## NHL matchup ticker
+
+`data/nhl-schedule.json` is refreshed with the other sports every six hours from the NHL’s public scoreboard feed. The ticker shows upcoming NHL games and start times in ET, without odds. The feed is free and requires no API key.
 
 ## Preview
 
@@ -83,7 +87,7 @@ Add settled picks to `results` with `sport`, `type`, `selection`, `odds`, `units
 - Picks breakdowns, filters, and bookmarks stored only on the visitor’s device.
 - American odds calculator with input validation, stake-inclusive returns, and separate profit.
 - Results ledger with odds-based net unit calculations.
-- NFL scoreboard strip and dedicated schedule page with automatic free-feed refreshes.
+- NFL schedule page plus NFL, NBA, and NHL matchup tickers with automatic free-feed refreshes.
 
 ## Assets
 

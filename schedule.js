@@ -3,9 +3,11 @@
 
   const DATA_URL = 'data/nfl-schedule.json';
   const NBA_DATA_URL = 'data/nba-schedule.json';
+  const NHL_DATA_URL = 'data/nhl-schedule.json';
   const RELEASE_URL = 'https://github.com/nflverse/nflverse-data/releases/tag/schedules';
   const NBA_SCHEDULE_URL = 'https://www.nba.com/schedule';
-  const scoreboardData = { NFL: null, NBA: null };
+  const NHL_SCHEDULE_URL = 'https://www.nhl.com/schedule';
+  const scoreboardData = { NFL: null, NBA: null, NHL: null };
   const scoreboardSelector = document.getElementById('scoreboard-sport-switch');
   let activeScoreboardSport = scoreboardSelector?.querySelector('[data-scoreboard-sport][aria-pressed="true"]')?.dataset.scoreboardSport || 'NFL';
 
@@ -21,6 +23,7 @@
     return new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'America/New_York' }).format(date).toUpperCase();
   };
   const kickoffLabel = (game) => {
+    if (game.live === true) return 'LIVE NOW';
     if (!game.time || game.time === '00:00') return 'TIME TBD';
     const match = String(game.time).match(/^(\d{1,2}):(\d{2})/);
     if (!match) return `${esc(game.time)} ET`;
@@ -44,14 +47,14 @@
     const games = Array.isArray(data?.games) ? data.games : [];
     const allUpcoming = futureGames(games);
     let upcoming;
-    if (sport === 'NBA') {
-      const nextDate = allUpcoming[0]?.date;
-      upcoming = nextDate ? allUpcoming.filter((game) => String(game.date) === String(nextDate)) : [];
-    } else {
+    if (sport === 'NFL') {
       const nextWeek = allUpcoming[0]?.week;
       upcoming = nextWeek == null
         ? allUpcoming.slice(0, 3)
         : allUpcoming.filter((game) => String(game.week) === String(nextWeek));
+    } else {
+      const nextDate = allUpcoming[0]?.date;
+      upcoming = nextDate ? allUpcoming.filter((game) => String(game.date) === String(nextDate)) : [];
     }
     if (!upcoming.length) {
       target.innerHTML = '<span class="scoreboard-empty">No upcoming ' + sport + ' matchups in the schedule feed.</span>';
@@ -62,7 +65,9 @@
       const tag = linked ? 'a' : 'span';
       const href = !linked ? '' : sport === 'NBA'
         ? ' href="' + NBA_SCHEDULE_URL + '" target="_blank" rel="noopener noreferrer"'
-        : ' href="schedule.html#week-' + esc(game.week) + '"';
+        : sport === 'NHL'
+          ? ' href="' + NHL_SCHEDULE_URL + '" target="_blank" rel="noopener noreferrer"'
+          : ' href="schedule.html#week-' + esc(game.week) + '"';
       return '<' + tag + ' class="scoreboard-game"' + href + '><span class="scoreboard-game-date">' + sport + ' / ' + esc(dateLabel(game)) + '</span><strong>' + esc(team(game.awayTeam)) + '</strong><span class="scoreboard-at">at</span><strong>' + esc(team(game.homeTeam)) + '</strong><span class="scoreboard-time">' + esc(kickoffLabel(game)) + '</span></' + tag + '>';
     };
     const cards = upcoming.map((game) => card(game, true)).join('');
@@ -87,11 +92,11 @@
   function updateScoreboardLink(sport) {
     const link = byId('scoreboard-schedule-link');
     if (!link) return;
-    if (sport === 'NBA') {
-      link.href = NBA_SCHEDULE_URL;
+    if (sport === 'NBA' || sport === 'NHL') {
+      link.href = sport === 'NBA' ? NBA_SCHEDULE_URL : NHL_SCHEDULE_URL;
       link.target = '_blank';
       link.rel = 'noopener noreferrer';
-      link.textContent = 'NBA SCHEDULE';
+      link.textContent = sport + ' SCHEDULE';
     } else {
       link.href = 'schedule.html';
       link.removeAttribute('target');
@@ -101,95 +106,26 @@
   }
 
   function selectScoreboardSport(sport) {
-    activeScoreboardSport = sport === 'NBA' ? 'NBA' : 'NFL';
+    activeScoreboardSport = ['NFL', 'NBA', 'NHL'].includes(sport) ? sport : 'NFL';
     if (scoreboardSelector) {
-      scoreboardSelector.querySelectorAll('[data-scoreboard-sport]').forEach((button) => {
-        const active = button.dataset.scoreboardSport === activeScoreboardSport;
-        button.classList.toggle('active', active);
-        button.setAttribute('aria-pressed', String(active));
-      });
-    }
-    updateScoreboardLink(activeScoreboardSport);
-    const data = scoreboardData[activeScoreboardSport];
-    if (data) {
-      renderScoreboard(data, activeScoreboardSport);
-    } else {
-      const target = byId('scoreboard-games');
-      if (target) target.innerHTML = '<span class="scoreboard-loading">Loading ' + activeScoreboardSport + ' matchups…</span>';
-    }
-  }
-
-  function statusLabel(game) {
-    if (isComplete(game)) return `${esc(game.awayScore)} — ${esc(game.homeScore)}`;
-    return kickoffLabel(game);
-  }
-
-  function renderSchedule(data) {
-    const grid = byId('week-grid');
-    if (!grid) return;
-    const games = Array.isArray(data.games) ? [...data.games].sort(gameSort) : [];
-    const filter = document.querySelector('[data-schedule-filter].active')?.dataset.scheduleFilter || 'all';
-    const filtered = games.filter((game) => filter === 'all' || (filter === 'upcoming' && !isComplete(game)) || (filter === 'results' && isComplete(game)));
-    const groups = filtered.reduce((result, game) => {
-      const key = game.week || 'TBD';
-      (result[key] ||= []).push(game);
-      return result;
-    }, {});
-    if (!filtered.length) {
-      grid.innerHTML = `<div class="schedule-empty"><span class="section-kicker">${filter === 'results' ? 'NO RESULTS YET' : 'SCHEDULE FEED'}</span><h2>${games.length ? 'Nothing in this view yet.' : 'Waiting on the first schedule refresh.'}</h2><p>The free NFL schedule feed will populate this page automatically after the scheduled GitHub Action runs.</p></div>`;
-      return;
-    }
-    grid.innerHTML = Object.entries(groups).map(([week, weekGames]) => `<section class="week-block" id="week-${esc(week)}"><div class="week-heading"><span class="section-kicker">NFL / WEEK ${esc(week)}</span><span>${weekGames.length} ${weekGames.length === 1 ? 'GAME' : 'GAMES'}</span></div><div class="week-games">${weekGames.map((game) => `<article class="game-card"><div class="game-date"><strong>${esc(dateLabel(game))}</strong><span>${esc(game.weekday || '')}</span></div><div class="game-matchup"><span>${esc(team(game.awayTeam))}</span><b>@</b><span>${esc(team(game.homeTeam))}</span></div><div class="game-status"><strong>${statusLabel(game)}</strong><span>${isComplete(game) ? 'FINAL' : 'KICKOFF'}</span></div><div class="game-line"><span>LINES</span><strong>COMING SOON</strong><small>Market feed not connected</small></div></article>`).join('')}</div></section>`).join('');
-  }
-
-  function renderMeta(data) {
-    const updated = byId('schedule-updated');
-    const season = byId('schedule-season');
-    if (season) season.textContent = `${data.season || 'NFL'} SEASON`;
-    if (!updated) return;
-    if (!data.updatedAt) {
-      updated.textContent = 'Last updated: waiting for first refresh';
-      return;
-    }
-    const date = new Date(data.updatedAt);
-    updated.textContent = `Last updated: ${Number.isNaN(date.getTime()) ? 'recently' : new Intl.DateTimeFormat('en-US', { dateStyle: 'medium', timeStyle: 'short' }).format(date)}`;
-  }
-
-  function bindFilters(data) {
-    document.querySelectorAll('[data-schedule-filter]').forEach((button) => button.addEventListener('click', () => {
-      document.querySelectorAll('[data-schedule-filter]').forEach((item) => {
-        const active = item === button;
-        item.classList.toggle('active', active);
-        item.setAttribute('aria-pressed', String(active));
-      });
-      renderSchedule(data);
-    }));
-  }
-
-  function renderError(error) {
-    const message = 'Schedule feed is temporarily unavailable. The next automatic refresh will try again.';
-    const target = byId('scoreboard-games');
-    if (target && activeScoreboardSport === 'NFL') target.innerHTML = `<span class="scoreboard-empty">${message}</span>`;
-    const grid = byId('week-grid');
-    if (grid) grid.innerHTML = `<div class="schedule-empty"><span class="section-kicker">FEED STATUS</span><h2>We’ll be back on the next refresh.</h2><p>${esc(error?.message || message)}</p></div>`;
-  }
-
-  if (scoreboardSelector) {
     scoreboardSelector.querySelectorAll('[data-scoreboard-sport]').forEach((button) => {
       button.addEventListener('click', () => selectScoreboardSport(button.dataset.scoreboardSport));
     });
     updateScoreboardLink(activeScoreboardSport);
-    fetch(NBA_DATA_URL, { cache: 'no-store' }).then((response) => {
-      if (!response.ok) throw new Error('NBA schedule data returned ' + response.status);
-      return response.json();
-    }).then((data) => {
-      scoreboardData.NBA = data;
-      if (activeScoreboardSport === 'NBA') renderScoreboard(data, 'NBA');
-    }).catch(() => {
-      if (activeScoreboardSport === 'NBA') {
-        const target = byId('scoreboard-games');
-        if (target) target.innerHTML = '<span class="scoreboard-empty">NBA matchups are temporarily unavailable.</span>';
-      }
+
+    [['NBA', NBA_DATA_URL], ['NHL', NHL_DATA_URL]].forEach(([sport, url]) => {
+      fetch(url, { cache: 'no-store' }).then((response) => {
+        if (!response.ok) throw new Error(sport + ' schedule data returned ' + response.status);
+        return response.json();
+      }).then((data) => {
+        scoreboardData[sport] = data;
+        if (activeScoreboardSport === sport) renderScoreboard(data, sport);
+      }).catch(() => {
+        if (activeScoreboardSport === sport) {
+          const target = byId('scoreboard-games');
+          if (target) target.innerHTML = '<span class="scoreboard-empty">' + sport + ' matchups are temporarily unavailable.</span>';
+        }
+      });
     });
   }
 

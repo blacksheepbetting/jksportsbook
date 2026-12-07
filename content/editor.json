@@ -320,7 +320,9 @@
       "tuneIn": "TUNE IN",
       "columns": "Columns",
       "betting": "Betting",
-      "bkLastLeg": "BK's Last Leg"
+      "bkLastLeg": "BK's Last Leg",
+      "nhl": "NHL",
+      "tennis": "TENNIS"
     },
     "masthead": {
       "strapline": "INDEPENDENT COVERAGE. UNFILTERED OPINIONS.",

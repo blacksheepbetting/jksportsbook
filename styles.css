@@ -623,10 +623,10 @@
 
 
 /* Homepage matchup ticker sport switch */
-.scoreboard-context{grid-area:label;display:flex;align-items:center;gap:10px;min-width:0}
+.scoreboard-context{grid-area:label;display:flex;align-items:center;gap:10px;min-width:0;flex-shrink:0}
 .scoreboard-context .scoreboard-label{grid-area:auto}
-.scoreboard-sport-switch{display:flex;align-items:center;gap:3px}
-.scoreboard-sport-option{min-height:24px;padding:3px 6px;border:1px solid #55564b;background:transparent;color:#c6c5bd;font:inherit;font-size:8px;font-weight:900;letter-spacing:.6px;line-height:1;cursor:pointer}
+.scoreboard-sport-switch{display:flex;align-items:center;gap:3px;flex-shrink:0}
+.scoreboard-sport-option{min-height:24px;padding:3px 6px;border:1px solid #55564b;background:transparent;color:#c6c5bd;font:inherit;font-size:8px;font-weight:900;letter-spacing:.6px;line-height:1;white-space:nowrap;cursor:pointer}
 .scoreboard-sport-option:hover{border-color:var(--yellow);color:#fff}
 .scoreboard-sport-option:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
 .scoreboard-sport-option.active{border-color:var(--yellow);background:var(--yellow);color:#111}

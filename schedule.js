@@ -108,6 +108,78 @@
   function selectScoreboardSport(sport) {
     activeScoreboardSport = ['NFL', 'NBA', 'NHL'].includes(sport) ? sport : 'NFL';
     if (scoreboardSelector) {
+      scoreboardSelector.querySelectorAll('[data-scoreboard-sport]').forEach((button) => {
+        const active = button.dataset.scoreboardSport === activeScoreboardSport;
+        button.classList.toggle('active', active);
+        button.setAttribute('aria-pressed', String(active));
+      });
+    }
+    updateScoreboardLink(activeScoreboardSport);
+    const data = scoreboardData[activeScoreboardSport];
+    if (data) {
+      renderScoreboard(data, activeScoreboardSport);
+    } else {
+      const target = byId('scoreboard-games');
+      if (target) target.innerHTML = '<span class="scoreboard-loading">Loading ' + activeScoreboardSport + ' matchups…</span>';
+    }
+  }
+
+  function statusLabel(game) {
+    if (isComplete(game)) return `${esc(game.awayScore)} — ${esc(game.homeScore)}`;
+    return kickoffLabel(game);
+  }
+
+  function renderSchedule(data) {
+    const grid = byId('week-grid');
+    if (!grid) return;
+    const games = Array.isArray(data.games) ? [...data.games].sort(gameSort) : [];
+    const filter = document.querySelector('[data-schedule-filter].active')?.dataset.scheduleFilter || 'all';
+    const filtered = games.filter((game) => filter === 'all' || (filter === 'upcoming' && !isComplete(game)) || (filter === 'results' && isComplete(game)));
+    const groups = filtered.reduce((result, game) => {
+      const key = game.week || 'TBD';
+      (result[key] ||= []).push(game);
+      return result;
+    }, {});
+    if (!filtered.length) {
+      grid.innerHTML = `<div class="schedule-empty"><span class="section-kicker">${filter === 'results' ? 'NO RESULTS YET' : 'SCHEDULE FEED'}</span><h2>${games.length ? 'Nothing in this view yet.' : 'Waiting on the first schedule refresh.'}</h2><p>The free NFL schedule feed will populate this page automatically after the scheduled GitHub Action runs.</p></div>`;
+      return;
+    }
+    grid.innerHTML = Object.entries(groups).map(([week, weekGames]) => `<section class="week-block" id="week-${esc(week)}"><div class="week-heading"><span class="section-kicker">NFL / WEEK ${esc(week)}</span><span>${weekGames.length} ${weekGames.length === 1 ? 'GAME' : 'GAMES'}</span></div><div class="week-games">${weekGames.map((game) => `<article class="game-card"><div class="game-date"><strong>${esc(dateLabel(game))}</strong><span>${esc(game.weekday || '')}</span></div><div class="game-matchup"><span>${esc(team(game.awayTeam))}</span><b>@</b><span>${esc(team(game.homeTeam))}</span></div><div class="game-status"><strong>${statusLabel(game)}</strong><span>${isComplete(game) ? 'FINAL' : 'KICKOFF'}</span></div><div class="game-line"><span>LINES</span><strong>COMING SOON</strong><small>Market feed not connected</small></div></article>`).join('')}</div></section>`).join('');
+  }
+
+  function renderMeta(data) {
+    const updated = byId('schedule-updated');
+    const season = byId('schedule-season');
+    if (season) season.textContent = `${data.season || 'NFL'} SEASON`;
+    if (!updated) return;
+    if (!data.updatedAt) {
+      updated.textContent = 'Last updated: waiting for first refresh';
+      return;
+    }
+    const date = new Date(data.updatedAt);
+    updated.textContent = `Last updated: ${Number.isNaN(date.getTime()) ? 'recently' : new Intl.DateTimeFormat('en-US', { dateStyle: 'medium', timeStyle: 'short' }).format(date)}`;
+  }
+
+  function bindFilters(data) {
+    document.querySelectorAll('[data-schedule-filter]').forEach((button) => button.addEventListener('click', () => {
+      document.querySelectorAll('[data-schedule-filter]').forEach((item) => {
+        const active = item === button;
+        item.classList.toggle('active', active);
+        item.setAttribute('aria-pressed', String(active));
+      });
+      renderSchedule(data);
+    }));
+  }
+
+  function renderError(error) {
+    const message = 'Schedule feed is temporarily unavailable. The next automatic refresh will try again.';
+    const target = byId('scoreboard-games');
+    if (target && activeScoreboardSport === 'NFL') target.innerHTML = `<span class="scoreboard-empty">${message}</span>`;
+    const grid = byId('week-grid');
+    if (grid) grid.innerHTML = `<div class="schedule-empty"><span class="section-kicker">FEED STATUS</span><h2>We’ll be back on the next refresh.</h2><p>${esc(error?.message || message)}</p></div>`;
+  }
+
+  if (scoreboardSelector) {
     scoreboardSelector.querySelectorAll('[data-scoreboard-sport]').forEach((button) => {
       button.addEventListener('click', () => selectScoreboardSport(button.dataset.scoreboardSport));
     });

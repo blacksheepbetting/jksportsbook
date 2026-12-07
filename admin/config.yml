@@ -84,6 +84,8 @@ collections:
                   - { label: All Sports Filter, name: allSports, widget: string }
                   - { label: NFL Filter, name: nfl, widget: string }
                   - { label: NBA Filter, name: nba, widget: string }
+                  - { label: NHL Filter, name: nhl, widget: string }
+                  - { label: Tennis Filter, name: tennis, widget: string }
                   - { label: College Filter, name: college, widget: string }
                   - { label: Soccer Tab, name: soccer, widget: string }
                   - { label: MLB Filter, name: mlb, widget: string }
@@ -322,7 +324,7 @@ collections:
             fields:
               - { label: ID, name: id, widget: string }
               - { label: Title, name: title, widget: string }
-              - { label: Sport, name: sport, widget: select, options: [NFL, NBA, College, MLB, Soccer, FPHL, All] }
+              - { label: Sport, name: sport, widget: select, options: [NFL, NBA, NHL, Tennis, College, MLB, Soccer, FPHL, All] }
               - { label: Category, name: category, widget: string }
               - { label: Betting Page Feature, name: deskSection, widget: select, options: [{ label: Not a betting feature, value: "" }, { label: Game of the Week, value: "game-of-week" }], required: false, hint: "Choose Game of the Week to place this article in the Betting page match analysis." }
               - { label: Type, name: type, widget: select, options: [story, feature], default: story }
@@ -386,7 +388,7 @@ collections:
             fields:
               - { label: Story ID, name: id, widget: string, hint: "Use a unique lowercase URL slug, such as jks-2026-11-12-season-preview." }
               - { label: Title, name: title, widget: string }
-              - { label: Sport, name: sport, widget: select, options: [NFL, NBA, College, MLB, Soccer, FPHL, All] }
+              - { label: Sport, name: sport, widget: select, options: [NFL, NBA, NHL, Tennis, College, MLB, Soccer, FPHL, All] }
               - { label: Category, name: category, widget: string }
               - { label: Art Style, name: art, widget: select, options: [stadium, court, baseball, playbook], default: playbook }
               - { label: Cover Photo, name: coverImage, widget: select, options: [{ label: Automatic by sport / topic, value: auto }, { label: Football - Black & White, value: football }, { label: Basketball - Black & White, value: basketball }, { label: Soccer - Black & White, value: soccer }, { label: Hockey - Black & White, value: hockey }, { label: Consumer Advocacy - Black & White, value: consumer-advocacy }, { label: Original Graphic Art, value: none }], default: auto, required: false }
@@ -423,7 +425,7 @@ collections:
             fields:
               - { label: Story ID, name: id, widget: string, hint: "Use a unique lowercase URL slug, such as jks-2026-11-12-season-preview." }
               - { label: Title, name: title, widget: string }
-              - { label: Sport, name: sport, widget: select, options: [NFL, NBA, College, MLB, Soccer, FPHL, All] }
+              - { label: Sport, name: sport, widget: select, options: [NFL, NBA, NHL, Tennis, College, MLB, Soccer, FPHL, All] }
               - { label: Category, name: category, widget: string }
               - { label: Art Style, name: art, widget: select, options: [stadium, court, baseball, playbook], default: playbook }
               - { label: Cover Photo, name: coverImage, widget: select, options: [{ label: Automatic by sport / topic, value: auto }, { label: Football - Black & White, value: football }, { label: Basketball - Black & White, value: basketball }, { label: Soccer - Black & White, value: soccer }, { label: Hockey - Black & White, value: hockey }, { label: Consumer Advocacy - Black & White, value: consumer-advocacy }, { label: Original Graphic Art, value: none }], default: auto, required: false }
@@ -461,7 +463,7 @@ collections:
             fields:
               - { label: Story ID, name: id, widget: string, hint: "Use a unique lowercase URL slug, such as jks-2026-11-12-season-preview." }
               - { label: Title, name: title, widget: string }
-              - { label: Sport, name: sport, widget: select, options: [NFL, NBA, College, MLB, Soccer, FPHL, All] }
+              - { label: Sport, name: sport, widget: select, options: [NFL, NBA, NHL, Tennis, College, MLB, Soccer, FPHL, All] }
               - { label: Betting Page Feature, name: deskSection, widget: select, options: [{ label: Not a betting feature, value: "" }, { label: Game of the Week, value: "game-of-week" }], required: false, hint: "Choose Game of the Week to place this article in the Betting page match analysis." }
               - { label: Category, name: category, widget: string }
               - { label: Art Style, name: art, widget: select, options: [stadium, court, baseball, playbook], default: playbook }
@@ -500,7 +502,7 @@ collections:
             fields:
               - { label: Story ID, name: id, widget: string, hint: "Use a unique lowercase URL slug, such as bossart-2026-11-12-cbb-preview." }
               - { label: Title, name: title, widget: string }
-              - { label: Sport, name: sport, widget: select, options: [NFL, NBA, College, MLB, Soccer, FPHL, All] }
+              - { label: Sport, name: sport, widget: select, options: [NFL, NBA, NHL, Tennis, College, MLB, Soccer, FPHL, All] }
               - { label: Category, name: category, widget: string }
               - { label: Art Style, name: art, widget: select, options: [stadium, court, baseball, playbook], default: playbook }
               - { label: Cover Photo, name: coverImage, widget: select, options: [{ label: Automatic by sport / topic, value: auto }, { label: Football - Black & White, value: football }, { label: Basketball - Black & White, value: basketball }, { label: Soccer - Black & White, value: soccer }, { label: Hockey - Black & White, value: hockey }, { label: Consumer Advocacy - Black & White, value: consumer-advocacy }, { label: Original Graphic Art, value: none }], default: auto, required: false }

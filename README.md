@@ -6,6 +6,10 @@ A black and yellow sports publication: original stories, columns, podcasts, and 
 
 `schedule.html` is the NFL Schedule & Lines page. `data/nfl-schedule.json` is refreshed by `.github/workflows/update-nfl-schedule.yml` every six hours from the public [nflverse schedule release](https://github.com/nflverse/nflverse-data/releases/tag/schedules). The page displays the feed timestamp and keeps future odds clearly marked as coming soon. The workflow only writes schedule data; it never changes a published pick's original odds.
 
+## NBA matchup ticker
+
+`data/nba-schedule.json` is refreshed alongside the NFL schedule every six hours by GitHub Actions. The matchup strip shows upcoming NBA games and tipoff times in ET, without odds. Its schedule snapshot comes from ESPN’s public scoreboard feed and may need adjustment if that feed changes.
+
 ## Preview
 
 From this folder, run `python3 -m http.server 8000` and visit `http://localhost:8000`.

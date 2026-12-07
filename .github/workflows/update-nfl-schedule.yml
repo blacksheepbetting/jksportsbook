@@ -1,4 +1,4 @@
-name: Update NFL and NBA schedules
+name: Update NFL, NBA, and NHL schedules
 
 on:
   workflow_dispatch:
@@ -7,6 +7,7 @@ on:
       - ".github/workflows/update-nfl-schedule.yml"
       - "scripts/update_nfl_schedule.py"
       - "scripts/update_nba_schedule.py"
+      - "scripts/update_nhl_schedule.py"
   schedule:
     - cron: "17 */6 * * *"
 
@@ -19,13 +20,14 @@ jobs:
     steps:
       - name: Check out site
         uses: actions/checkout@v4
-      - name: Refresh free NFL and NBA schedule snapshots
+      - name: Refresh free NFL, NBA, and NHL schedule snapshots
         run: |
           python scripts/update_nfl_schedule.py
           python scripts/update_nba_schedule.py
+          python scripts/update_nhl_schedule.py
       - name: Commit updated schedules
         run: |
-          git add data/nfl-schedule.json data/nba-schedule.json
+          git add data/nfl-schedule.json data/nba-schedule.json data/nhl-schedule.json
           if git diff --cached --quiet; then
             echo "Schedules are already current."
             exit 0

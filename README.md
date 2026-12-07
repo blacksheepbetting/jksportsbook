@@ -8,7 +8,7 @@ A black and yellow sports publication: original stories, columns, podcasts, and 
 
 ## NBA matchup ticker
 
-`data/nba-schedule.json` is refreshed alongside the NFL schedule every six hours by GitHub Actions. The matchup strip shows upcoming NBA games and tipoff times in ET, without odds. Its schedule snapshot comes from ESPN’s public scoreboard feed and may need adjustment if that feed changes.
+`data/nba-schedule.json` is refreshed alongside the NFL schedule every six hours by GitHub Actions. The matchup strip shows upcoming NBA games and tipoff times in ET, without odds. Its schedule snapshot comes from NBA’s public schedule CDN and may need adjustment if that feed changes.
 
 ## Preview
 

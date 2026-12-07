@@ -1,4 +1,4 @@
-name: Update NFL schedule
+name: Update NFL and NBA schedules
 
 on:
   workflow_dispatch:
@@ -6,6 +6,7 @@ on:
     paths:
       - ".github/workflows/update-nfl-schedule.yml"
       - "scripts/update_nfl_schedule.py"
+      - "scripts/update_nba_schedule.py"
   schedule:
     - cron: "17 */6 * * *"
 
@@ -18,17 +19,19 @@ jobs:
     steps:
       - name: Check out site
         uses: actions/checkout@v4
-      - name: Refresh free NFL schedule snapshot
-        run: python scripts/update_nfl_schedule.py
-      - name: Commit updated schedule
+      - name: Refresh free NFL and NBA schedule snapshots
         run: |
-          if git diff --quiet -- data/nfl-schedule.json; then
-            echo "Schedule is already current."
+          python scripts/update_nfl_schedule.py
+          python scripts/update_nba_schedule.py
+      - name: Commit updated schedules
+        run: |
+          git add data/nfl-schedule.json data/nba-schedule.json
+          if git diff --cached --quiet; then
+            echo "Schedules are already current."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/nfl-schedule.json
-          git commit -m "chore: refresh NFL schedule"
+          git commit -m "chore: refresh NFL and NBA schedules"
           git pull --rebase origin main
           git push

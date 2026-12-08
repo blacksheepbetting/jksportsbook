@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "new-to-the-nhl-start-here",
+      "title": "New to the NHL? Start Here.",
+      "sport": "NHL",
+      "category": "NHL Primer",
+      "art": "stadium",
+      "coverImage": "hockey",
+      "artLabel": "NHL / FIVE THINGS TO KNOW",
+      "deck": "Five storylines to help you find your footing before the next puck drops.",
+      "author": "Corey Becker | JKSPORTSBOOK",
+      "readTime": "4 min read",
+      "authorId": "corey-becker",
+      "publishedAt": "2026-12-08",
+      "shareTitle": "New to the NHL? Start Here.",
+      "shareDescription": "Five storylines to help you find your footing before the next puck drops.",
+      "shareImage": "assets/uploads/jksb-cover-hockey.jpg",
+      "label": "The Becker Report",
+      "featureInNewsroom": true,
+      "body": "<p>The NFL gets a few big game days each week. The NBA can fill a lot of the nights in between. But if basketball isn’t your thing, hockey is waiting. This is my first NHL piece, so think of it as a quick guide—not a scouting report. Here are five storylines to get you started.</p>\n\n<h2>1. The early leaders are already easy to spot.</h2>\n<p>As of Dec. 7, Minnesota leads the NHL with 48 points. Carolina is right behind at 47, Edmonton has 46, and Ottawa leads the Atlantic Division with 43. Nobody has run away with it, but there’s a team worth keeping an eye on almost every night. <a href=\"https://www.nhl.com/standings\">Check the NHL standings</a>.</p>\n\n<h2>2. Carolina’s start shouldn’t surprise anybody.</h2>\n<p>The Hurricanes are the defending champions, they’re 22–4–3, and 20 of the 22 players who dressed for their 2026 postseason run are back. Carolina didn’t just get hot. This is a proven team that kept almost all of its championship group together. <a href=\"https://www.nhl.com/news/carolina-hurricanes-to-raise-championship-banner-focus-on-repeat-bid\">NHL.com has the roster-return details</a>.</p>\n<p>And repeat runs are real. Pittsburgh won back-to-back Cups in 2016 and 2017. Tampa Bay did it in 2020 and 2021. Florida did it in 2024 and 2025. So Carolina trying to repeat isn’t a wild idea. A three-peat is another story: the Islanders’ four straight titles from 1980 to 1983 are the last time an NHL team won at least three in a row. <a href=\"https://records.nhl.com/records/scf-team-records/stanley-cups/most-consecutive-stanley-cups\">See the NHL’s consecutive-Cup record book</a>.</p>\n\n<h2>3. Edmonton can dominate the regular season. I’m waiting on the ending.</h2>\n<p>Connor McDavid leads the league with 69 points. Leon Draisaitl leads with 28 goals, and Edmonton is on top of the Pacific. We know what those two can do when the games come fast and the points pile up. <a href=\"https://www.nhl.com/stats/skaters\">Check the NHL scoring leaders</a>.</p>\n<p>But Florida beat Edmonton in the Stanley Cup Final in both 2024 and 2025. So forgive me if I’m not ready to hand the Oilers the trophy in December. I’ll believe it when they lift it.</p>\n\n<h2>4. Buffalo has found two different ways to make a game stressful.</h2>\n<p>On Dec. 1, the Sabres went up 2–0 in Edmonton, then watched the Oilers tie it and win in a shootout. In their next game, Buffalo fell behind 3–0 in Seattle and lost 5–3. <a href=\"https://www.nhl.com/news/live-updates-oilers-vs-sabres-12-01-26\">Edmonton’s comeback</a> and <a href=\"https://www.nhl.com/news/buffalo-sabres-seattle-kraken-game-recap-december-6-2026\">Seattle’s win</a> tell both halves of the story.</p>\n<p>Buffalo is 13–12–5 and sixth in the Atlantic. There’s enough offense to keep the Sabres in games. The trick is making the game look the same at the final horn as it did when things were going well.</p>\n\n<h2>5. Bedard’s out again, but McKenna is another name to learn.</h2>\n<p>Connor Bedard returned after surgery on his left shoulder, then injured his right shoulder in November and had a second surgery. He’s expected to miss about four months, which puts a return around late March. That stinks. <a href=\"https://www.nhl.com/news/roman-kantserov-switch-to-center-adding-up-big-numbers-for-chicago-blackhawks\">NHL.com reported the latest recovery estimate</a>.</p>\n<p>Meanwhile, Toronto’s 2026 first overall pick, Gavin McKenna, has 19 points in 30 games—a strong start. He’s day-to-day with an upper-body injury, so check his status before expecting to see him in the lineup. <a href=\"https://www.nhl.com/news/nhl-status-report-news-and-notes-december-7-2026\">See the NHL’s status report</a>.</p>\n\n<p>If you’re tuning in as a bettor, here’s the first habit to pick up: <strong>check who’s starting in net.</strong> The stars get the attention, but the goalie can change the whole game—and the price.</p>"
+    },
+    {
       "id": "no-more-almost-zverev-top-spot-2026-12-08",
       "title": "No More Almost: Is Zverev Finally in the Driver’s Seat?",
       "sport": "Tennis",

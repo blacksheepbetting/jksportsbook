@@ -2,7 +2,7 @@
   "source": "nflverse",
   "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/tag/schedules",
   "season": 2026,
-  "updatedAt": "2026-12-08T01:59:11Z",
+  "updatedAt": "2026-12-08T18:24:52Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -2702,9 +2702,9 @@
       "time": "20:15",
       "awayTeam": "DAL",
       "homeTeam": "SEA",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 10,
+      "homeScore": 36,
+      "completed": true
     },
     {
       "id": "2026_14_MIN_NE",

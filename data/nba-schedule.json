@@ -2,7 +2,7 @@
   "source": "NBA public schedule CDN",
   "sourceUrl": "https://www.nba.com/schedule",
   "season": "2026-27",
-  "updatedAt": "2026-12-07T12:03:39Z",
+  "updatedAt": "2026-12-08T01:59:12Z",
   "games": [
     {
       "id": "0022601212",
@@ -15,7 +15,7 @@
       "homeTeam": "IND",
       "awayScore": null,
       "homeScore": null,
-      "live": false,
+      "live": true,
       "completed": false
     },
     {
@@ -29,7 +29,7 @@
       "homeTeam": "TOR",
       "awayScore": null,
       "homeScore": null,
-      "live": false,
+      "live": true,
       "completed": false
     },
     {
@@ -43,7 +43,7 @@
       "homeTeam": "CHI",
       "awayScore": null,
       "homeScore": null,
-      "live": false,
+      "live": true,
       "completed": false
     },
     {
@@ -57,7 +57,7 @@
       "homeTeam": "NOP",
       "awayScore": null,
       "homeScore": null,
-      "live": false,
+      "live": true,
       "completed": false
     },
     {

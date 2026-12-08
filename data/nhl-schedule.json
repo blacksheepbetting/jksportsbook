@@ -1,7 +1,7 @@
 {
   "source": "NHL public scoreboard feed",
   "sourceUrl": "https://www.nhl.com/schedule",
-  "updatedAt": "2026-12-07T12:03:40Z",
+  "updatedAt": "2026-12-08T01:59:12Z",
   "games": [
     {
       "id": "2026020482",
@@ -13,10 +13,10 @@
       "commenceAt": "2026-12-07T18:00:00Z",
       "awayTeam": "COL",
       "homeTeam": "NYI",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 2,
+      "homeScore": 1,
       "live": false,
-      "completed": false
+      "completed": true
     },
     {
       "id": "2026020483",
@@ -30,7 +30,7 @@
       "homeTeam": "TBL",
       "awayScore": null,
       "homeScore": null,
-      "live": false,
+      "live": true,
       "completed": false
     },
     {
@@ -45,7 +45,7 @@
       "homeTeam": "NYR",
       "awayScore": null,
       "homeScore": null,
-      "live": false,
+      "live": true,
       "completed": false
     },
     {

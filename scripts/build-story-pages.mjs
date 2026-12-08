@@ -19,6 +19,7 @@ function coverFor(story) {
     basketball:'assets/uploads/jksb-cover-basketball.jpg',
     soccer:'assets/uploads/jksb-cover-soccer.jpg',
     hockey:'assets/uploads/jksb-cover-hockey.jpg',
+    tennis:'assets/uploads/jksb-cover-tennis.jpg',
     'inside-the-fed':'assets/uploads/inside-the-fed-beginning.png',
     'consumer-advocacy':'assets/uploads/jksb-cover-consumer-advocacy.jpg'
   };
@@ -26,7 +27,8 @@ function coverFor(story) {
   if (key === 'none') return '';
   if (key === 'auto' || !key) {
     const topic = [story.sport, story.category, story.title, story.deck, story.series].join(' ').toLowerCase();
-    key = /soccer|touchline/.test(topic) ? 'soccer'
+    key = /tennis|atp|wta|zverev|grand slam/.test(topic) ? 'tennis'
+      : /soccer|touchline/.test(topic) ? 'soccer'
       : /fphl|hockey/.test(topic) ? 'hockey'
       : /nba|cbb|basketball/.test(topic) ? 'basketball'
       : /nfl|football|supercontest|raiders|seahawks/.test(topic) ? 'football'

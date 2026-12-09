@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Create a free JKSPORTSBOOK member account to follow your favorite writers, sports, and weekly Top Bets.">
+  <title>Members — JKSPORTSBOOK</title>
+  <link rel="icon" href="assets/jksportsbook-logo.png?v=logo-20261112" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="members.css">
+  <script src="members.js" defer></script>
+</head>
+<body class="members-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="topline wrap"><span>INDEPENDENT SPORTS. UNFILTERED OPINIONS.</span><span>THE JKSPORTSBOOK NETWORK</span></div>
+    <div class="masthead wrap">
+      <a href="index.html" class="brand" aria-label="JKSPORTSBOOK home"><img class="brand-logo" src="assets/jksportsbook-logo.png?v=logo-20261112" alt="" aria-hidden="true"><span class="brand-tag">MORE THAN THE SCORE.</span></a>
+      <nav class="main-nav" aria-label="Main navigation"><a href="index.html#latest">The Latest</a><a href="archive.html">Stories</a><a href="columns.html">Columns</a><a href="shows.html">Shows</a><a class="members-nav-active" href="members.html" aria-current="page">Members</a></nav>
+      <a class="header-cta" href="#account-panel">JOIN THE DESK <span>↗</span></a>
+    </div>
+  </header>
+
+  <main id="main" class="member-main">
+    <div class="member-wrap">
+      <section class="member-hero" aria-labelledby="member-title">
+        <div class="member-hero-copy">
+          <span class="member-kicker"><span class="member-dot"></span> THE JKSPORTSBOOK MEMBER DESK</span>
+          <p class="member-edition">FOUNDING MEMBERS / 001</p>
+          <h1 id="member-title">A closer seat<br>to the <span>game.</span></h1>
+          <p class="member-deck">Follow the writers and sports you care about. Get the weekly member Top Bets card, season previews, and more from the voices you already read.</p>
+          <a class="member-button" href="#account-panel">CLAIM A FOUNDING SEAT <span>↗</span></a>
+          <p class="member-price">FREE TO JOIN <span>·</span> NO PAYMENT INFORMATION</p>
+        </div>
+        <aside class="founding-mark" aria-label="The first 65 founding members">
+          <span class="founding-overline">THE FIRST</span>
+          <strong>65</strong>
+          <span class="founding-caption">FOUNDING MEMBERS</span>
+          <span class="founding-rule"></span>
+          <p>One account.<br>A closer seat to the game.</p>
+        </aside>
+      </section>
+
+      <section class="member-benefits" id="benefits" aria-labelledby="benefits-title">
+        <div class="member-section-heading"><span class="member-kicker">MORE THAN A SIGN-IN</span><h2 id="benefits-title">Make it <span>yours.</span></h2></div>
+        <div class="benefit-grid">
+          <article class="benefit-card"><span class="benefit-index">01 / YOUR FEED</span><h3>Follow your people.</h3><p>Choose favorite writers, personalities, teams, and leagues. Your member page brings the coverage you care about together.</p></article>
+          <article class="benefit-card"><span class="benefit-index">02 / THE PICKS</span><h3>The weekly Top Bets card.</h3><p>See the week’s top published picks and the thinking behind them in one clear member view.</p></article>
+          <article class="benefit-card"><span class="benefit-index">03 / ALL SEASON</span><h3>Get ahead of the schedule.</h3><p>NFL, NBA, NHL, MLB, and esports previews, plus coverage of survivor pools and other tournament opportunities.</p></article>
+        </div>
+        <div class="founding-callout"><span class="founding-callout-number">65</span><div><span class="member-kicker">FOUNDING MEMBER PERKS</span><h3>Get in early. Stay in for the long haul.</h3><p>The first 65 members are planned to receive lifetime access to member material, free JKSPORTSBOOK merch, and eligibility for member giveaways. Each giveaway will have its own posted rules.</p></div></div>
+      </section>
+
+      <section class="member-account-layout" aria-label="Member account and privacy details">
+        <div class="account-intro-panel">
+          <span class="member-kicker">YOUR ACCOUNT, YOUR CALL</span>
+          <h2>Start with the basics.</h2>
+          <p>Use an email to create your account. Newsletter updates are a separate, optional choice. You can pick your sports and writers after signup.</p>
+          <div class="privacy-points"><p><span>01</span> No payment details to join.</p><p><span>02</span> Newsletter opt-in stays optional.</p><p><span>03</span> Your picks and reading interests stay in your account.</p></div>
+        </div>
+
+        <section class="account-panel" id="account-panel" aria-labelledby="account-title">
+          <div class="account-panel-head"><span class="member-kicker">MEMBER ACCESS</span><span class="account-lock">FREE ACCOUNT / 01</span></div>
+          <div class="account-tabs" role="tablist" aria-label="Account action">
+            <button class="account-tab active" id="tab-signup" type="button" role="tab" aria-selected="true" aria-controls="signup-panel">CREATE ACCOUNT</button>
+            <button class="account-tab" id="tab-login" type="button" role="tab" aria-selected="false" aria-controls="login-panel">SIGN IN</button>
+          </div>
+          <div class="preview-notice" id="preview-notice" role="status">Account preview: this form is not connected and will not save or send your information.</div>
+          <h2 id="account-title">Create your account.</h2>
+          <form id="signup-panel" class="account-form" role="tabpanel" aria-labelledby="tab-signup">
+            <label for="signup-name">Name <span>OPTIONAL</span></label>
+            <input id="signup-name" name="name" type="text" autocomplete="name" placeholder="How should we address you?">
+            <label for="signup-email">Email address</label>
+            <input id="signup-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <label for="signup-password">Password</label>
+            <input id="signup-password" name="password" type="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters" required>
+            <label class="consent-check"><input id="newsletter-optin" type="checkbox"><span>Send me JKSPORTSBOOK email updates. Optional; account emails are separate.</span></label>
+            <button class="member-submit" type="submit">CREATE FREE ACCOUNT <span>↗</span></button>
+          </form>
+          <form id="login-panel" class="account-form" role="tabpanel" aria-labelledby="tab-login" hidden>
+            <label for="login-email">Email address</label>
+            <input id="login-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <label for="login-password">Password</label>
+            <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Your password" required>
+            <button class="member-submit" type="submit">SIGN IN <span>↗</span></button>
+            <button class="text-button" id="reset-password" type="button">Forgot password?</button>
+          </form>
+          <p class="account-privacy">Before activation, we’ll connect secure sign-in and publish a clear privacy notice. <a href="#privacy-note">How member data will be used</a></p>
+        </section>
+      </section>
+
+      <section class="member-bottom" id="privacy-note" aria-label="Privacy and launch details">
+        <span>GOOD STORIES. HONEST TAKES. YOUR SPORTS.</span>
+        <p>Preview only. Nothing typed here leaves your browser. Signup will be enabled after we configure and review the account service and privacy details.</p>
+        <a href="index.html">BACK TO THE NEWSROOM <span>↗</span></a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="wrap"><div class="footer-top"><a href="index.html" class="footer-brand">JK<span>SPORTSBOOK</span><sup>↗</sup></a><nav aria-label="Footer navigation"><a href="index.html#latest">Stories</a><a href="shows.html">Shows</a><a href="columns.html">Columns</a><a href="betting.html">Betting</a><a href="members.html">Members</a></nav><a href="#main" class="back-top">BACK TO TOP ↑</a></div><div class="footer-bottom"><p>© <span id="year">2026</span> JKSPORTSBOOK. More than the score.</p><p>21+ audience. Sports commentary and entertainment. No bets accepted. Play responsibly.</p><span>FOUNDING MEMBERS / PREVIEW</span></div></div></footer>
+</body>
+</html>

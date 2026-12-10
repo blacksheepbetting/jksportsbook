@@ -95,46 +95,55 @@
   ],
   "bestBets": [
     {
-      "poster": "Horse",
-      "personalityId": "the-horse",
-      "selection": "Texans -2.5"
-    },
-    {
-      "poster": "Horse",
-      "personalityId": "the-horse",
-      "selection": "Titans +4"
-    },
-    {
-      "poster": "Horse",
-      "personalityId": "the-horse",
-      "selection": "Lions -5"
+      "poster": "Q",
+      "selection": "Colts ML"
     },
     {
       "poster": "Q",
-      "selection": "Jaguars +3"
+      "selection": "Falcons ML"
     },
     {
       "poster": "Q",
-      "selection": "Saints +5.5"
+      "selection": "Bengals ML"
     },
     {
-      "poster": "Q",
-      "selection": "Bucs -6.5"
+      "poster": "Horse",
+      "personalityId": "the-horse",
+      "selection": "Chargers ML"
+    },
+    {
+      "poster": "Horse",
+      "personalityId": "the-horse",
+      "selection": "Bengals ML"
+    },
+    {
+      "poster": "Horse",
+      "personalityId": "the-horse",
+      "selection": "Falcons +4"
+    },
+    {
+      "poster": "Horse",
+      "personalityId": "the-horse",
+      "selection": "Ladd McConkey"
     },
     {
       "poster": "Bossart",
       "personalityId": "ryan-bossart",
-      "selection": "Bills -6"
+      "selection": "Eagles/Colts Over 41"
     },
     {
       "poster": "Bossart",
       "personalityId": "ryan-bossart",
-      "selection": "Bears -2.5"
+      "selection": "Seahawks -7"
     },
     {
       "poster": "Bossart",
       "personalityId": "ryan-bossart",
-      "selection": "Lions -5"
+      "selection": "Jaguars ML"
+    },
+    {
+      "poster": "Josh",
+      "selection": "Calvin Ridley Touchdown"
     }
   ],
   "radarStoryIds": [

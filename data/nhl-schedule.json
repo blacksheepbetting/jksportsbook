@@ -1,7 +1,7 @@
 {
   "source": "NHL public scoreboard feed",
   "sourceUrl": "https://www.nhl.com/schedule",
-  "updatedAt": "2026-12-09T11:20:53Z",
+  "updatedAt": "2026-12-10T02:59:54Z",
   "games": [
     {
       "id": "2026020496",
@@ -13,10 +13,10 @@
       "commenceAt": "2026-12-10T00:00:00Z",
       "awayTeam": "DET",
       "homeTeam": "NJD",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 1,
+      "homeScore": 7,
       "live": false,
-      "completed": false
+      "completed": true
     },
     {
       "id": "2026020497",
@@ -30,7 +30,7 @@
       "homeTeam": "DAL",
       "awayScore": null,
       "homeScore": null,
-      "live": false,
+      "live": true,
       "completed": false
     },
     {
@@ -45,7 +45,7 @@
       "homeTeam": "LAK",
       "awayScore": null,
       "homeScore": null,
-      "live": false,
+      "live": true,
       "completed": false
     },
     {

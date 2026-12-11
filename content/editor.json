@@ -3,17 +3,17 @@
     "title": "The JKSPORTSBOOK Podcast",
     "spotifyUrl": "",
     "appleUrl": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Q8Sn4mlnD7U",
+    "youtubeUrl": "https://www.youtube.com/watch?v=LSQD7gKBnCc",
     "episodes": [
       {
         "id": "current-episode",
-        "title": "NFL Week 13 Podcast",
-        "number": "NFL WEEK 13",
+        "title": "NFL Week 14 Podcast",
+        "number": "NFL WEEK 14",
         "duration": "YouTube",
-        "description": "The JKSPORTSBOOK crew breaks down Week 13 in the NFL.",
-        "videoUrl": "https://www.youtube.com/embed/Q8Sn4mlnD7U",
-        "thumbnailUrl": "https://i.ytimg.com/vi/Q8Sn4mlnD7U/hqdefault.jpg",
-        "listenUrl": "https://www.youtube.com/watch?v=Q8Sn4mlnD7U",
+        "description": "The JKSPORTSBOOK crew breaks down Week 14 in the NFL.",
+        "videoUrl": "https://www.youtube.com/embed/LSQD7gKBnCc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/LSQD7gKBnCc/hqdefault.jpg",
+        "listenUrl": "https://www.youtube.com/watch?v=LSQD7gKBnCc",
         "personalityIds": [
           "ryan-bossart"
         ]

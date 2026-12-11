@@ -2,7 +2,7 @@
   "source": "nflverse",
   "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/tag/schedules",
   "season": 2026,
-  "updatedAt": "2026-12-10T22:42:45Z",
+  "updatedAt": "2026-12-11T15:04:57Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -2716,9 +2716,9 @@
       "time": "20:15",
       "awayTeam": "MIN",
       "homeTeam": "NE",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 10,
+      "homeScore": 9,
+      "completed": true
     },
     {
       "id": "2026_14_TB_BAL",

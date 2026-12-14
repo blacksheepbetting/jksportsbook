@@ -2,7 +2,7 @@
   "source": "nflverse",
   "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/tag/schedules",
   "season": 2026,
-  "updatedAt": "2026-12-13T21:34:50Z",
+  "updatedAt": "2026-12-14T14:03:51Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -2842,9 +2842,9 @@
       "time": "16:05",
       "awayTeam": "LAC",
       "homeTeam": "LV",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 41,
+      "homeScore": 18,
+      "completed": true
     },
     {
       "id": "2026_14_KC_CIN",
@@ -2870,9 +2870,9 @@
       "time": "16:25",
       "awayTeam": "NYG",
       "homeTeam": "SEA",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 10,
+      "homeScore": 38,
+      "completed": true
     },
     {
       "id": "2026_14_LA_SF",
@@ -2884,9 +2884,9 @@
       "time": "16:25",
       "awayTeam": "LA",
       "homeTeam": "SF",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 12,
+      "homeScore": 27,
+      "completed": true
     },
     {
       "id": "2026_14_BUF_GB",
@@ -2898,9 +2898,9 @@
       "time": "20:20",
       "awayTeam": "BUF",
       "homeTeam": "GB",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 40,
+      "homeScore": 37,
+      "completed": true
     },
     {
       "id": "2026_14_PIT_JAX",

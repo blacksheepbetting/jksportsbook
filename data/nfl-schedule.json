@@ -2,7 +2,7 @@
   "source": "nflverse",
   "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/tag/schedules",
   "season": 2026,
-  "updatedAt": "2026-12-14T14:03:51Z",
+  "updatedAt": "2026-12-15T13:55:45Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -2912,9 +2912,9 @@
       "time": "20:15",
       "awayTeam": "PIT",
       "homeTeam": "JAX",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 9,
+      "homeScore": 27,
+      "completed": true
     },
     {
       "id": "2026_15_SF_LAC",
@@ -3229,9 +3229,9 @@
       "season": 2026,
       "week": "16",
       "gameType": "REG",
-      "date": "2026-12-27",
-      "weekday": "Sunday",
-      "time": "13:00",
+      "date": "2026-12-26",
+      "weekday": "Saturday",
+      "time": "16:30",
       "awayTeam": "CIN",
       "homeTeam": "IND",
       "awayScore": null,
@@ -3257,9 +3257,9 @@
       "season": 2026,
       "week": "16",
       "gameType": "REG",
-      "date": "2026-12-27",
-      "weekday": "Sunday",
-      "time": "13:00",
+      "date": "2026-12-26",
+      "weekday": "Saturday",
+      "time": "20:00",
       "awayTeam": "WAS",
       "homeTeam": "MIN",
       "awayScore": null,

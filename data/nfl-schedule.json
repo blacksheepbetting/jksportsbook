@@ -2,7 +2,7 @@
   "source": "nflverse",
   "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/tag/schedules",
   "season": 2026,
-  "updatedAt": "2026-12-17T22:04:26Z",
+  "updatedAt": "2026-12-18T05:21:55Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -2926,9 +2926,9 @@
       "time": "20:15",
       "awayTeam": "SF",
       "homeTeam": "LAC",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 31,
+      "homeScore": 21,
+      "completed": true
     },
     {
       "id": "2026_15_SEA_PHI",

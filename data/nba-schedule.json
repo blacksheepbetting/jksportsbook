@@ -2,7 +2,7 @@
   "source": "NBA public schedule CDN",
   "sourceUrl": "https://www.nba.com/schedule",
   "season": "2026-27",
-  "updatedAt": "2026-12-20T17:22:28Z",
+  "updatedAt": "2026-12-20T21:36:29Z",
   "games": [
     {
       "id": "0022600400",
@@ -15,7 +15,7 @@
       "homeTeam": "BKN",
       "awayScore": null,
       "homeScore": null,
-      "live": false,
+      "live": true,
       "completed": false
     },
     {
@@ -29,7 +29,7 @@
       "homeTeam": "TOR",
       "awayScore": null,
       "homeScore": null,
-      "live": false,
+      "live": true,
       "completed": false
     },
     {
@@ -43,7 +43,7 @@
       "homeTeam": "MEM",
       "awayScore": null,
       "homeScore": null,
-      "live": false,
+      "live": true,
       "completed": false
     },
     {

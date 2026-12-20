@@ -2,7 +2,7 @@
   "source": "nflverse",
   "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/tag/schedules",
   "season": 2026,
-  "updatedAt": "2026-12-19T21:17:16Z",
+  "updatedAt": "2026-12-20T04:59:09Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -2940,9 +2940,9 @@
       "time": "17:00",
       "awayTeam": "SEA",
       "homeTeam": "PHI",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 25,
+      "homeScore": 17,
+      "completed": true
     },
     {
       "id": "2026_15_CHI_BUF",
@@ -2954,9 +2954,9 @@
       "time": "20:20",
       "awayTeam": "CHI",
       "homeTeam": "BUF",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 28,
+      "homeScore": 34,
+      "completed": true
     },
     {
       "id": "2026_15_CIN_CAR",

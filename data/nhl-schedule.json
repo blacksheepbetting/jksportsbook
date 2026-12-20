@@ -1,7 +1,7 @@
 {
   "source": "NHL public scoreboard feed",
   "sourceUrl": "https://www.nhl.com/schedule",
-  "updatedAt": "2026-12-19T21:17:17Z",
+  "updatedAt": "2026-12-20T04:59:16Z",
   "games": [
     {
       "id": "2026020567",
@@ -43,10 +43,10 @@
       "commenceAt": "2026-12-19T20:30:00Z",
       "awayTeam": "UTA",
       "homeTeam": "EDM",
-      "awayScore": null,
-      "homeScore": null,
-      "live": true,
-      "completed": false
+      "awayScore": 2,
+      "homeScore": 3,
+      "live": false,
+      "completed": true
     },
     {
       "id": "2026020570",
@@ -58,10 +58,10 @@
       "commenceAt": "2026-12-20T00:00:00Z",
       "awayTeam": "TBL",
       "homeTeam": "TOR",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 5,
+      "homeScore": 1,
       "live": false,
-      "completed": false
+      "completed": true
     },
     {
       "id": "2026020571",
@@ -73,10 +73,10 @@
       "commenceAt": "2026-12-20T00:00:00Z",
       "awayTeam": "STL",
       "homeTeam": "WSH",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 5,
+      "homeScore": 2,
       "live": false,
-      "completed": false
+      "completed": true
     },
     {
       "id": "2026020572",
@@ -88,10 +88,10 @@
       "commenceAt": "2026-12-20T00:00:00Z",
       "awayTeam": "LAK",
       "homeTeam": "CBJ",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 5,
+      "homeScore": 6,
       "live": false,
-      "completed": false
+      "completed": true
     },
     {
       "id": "2026020573",
@@ -103,10 +103,10 @@
       "commenceAt": "2026-12-20T00:00:00Z",
       "awayTeam": "MTL",
       "homeTeam": "MIN",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 4,
+      "homeScore": 3,
       "live": false,
-      "completed": false
+      "completed": true
     },
     {
       "id": "2026020574",
@@ -118,10 +118,10 @@
       "commenceAt": "2026-12-20T00:00:00Z",
       "awayTeam": "DAL",
       "homeTeam": "WPG",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 2,
+      "homeScore": 4,
       "live": false,
-      "completed": false
+      "completed": true
     },
     {
       "id": "2026020575",
@@ -135,7 +135,7 @@
       "homeTeam": "VAN",
       "awayScore": null,
       "homeScore": null,
-      "live": false,
+      "live": true,
       "completed": false
     },
     {

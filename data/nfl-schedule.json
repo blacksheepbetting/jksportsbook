@@ -2,7 +2,7 @@
   "source": "nflverse",
   "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/tag/schedules",
   "season": 2026,
-  "updatedAt": "2026-12-20T21:36:28Z",
+  "updatedAt": "2026-12-21T05:39:28Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -3024,9 +3024,9 @@
       "time": "13:00",
       "awayTeam": "BAL",
       "homeTeam": "PIT",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 13,
+      "homeScore": 13,
+      "completed": true
     },
     {
       "id": "2026_15_NO_TB",
@@ -3080,9 +3080,9 @@
       "time": "16:05",
       "awayTeam": "NYJ",
       "homeTeam": "ARI",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 35,
+      "homeScore": 14,
+      "completed": true
     },
     {
       "id": "2026_15_DAL_LA",
@@ -3094,9 +3094,9 @@
       "time": "16:25",
       "awayTeam": "DAL",
       "homeTeam": "LA",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 23,
+      "homeScore": 30,
+      "completed": true
     },
     {
       "id": "2026_15_DEN_LV",
@@ -3108,9 +3108,9 @@
       "time": "16:25",
       "awayTeam": "DEN",
       "homeTeam": "LV",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 31,
+      "homeScore": 30,
+      "completed": true
     },
     {
       "id": "2026_15_DET_MIN",
@@ -3122,9 +3122,9 @@
       "time": "20:20",
       "awayTeam": "DET",
       "homeTeam": "MIN",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 27,
+      "homeScore": 24,
+      "completed": true
     },
     {
       "id": "2026_15_NE_KC",

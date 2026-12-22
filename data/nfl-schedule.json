@@ -2,7 +2,7 @@
   "source": "nflverse",
   "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/tag/schedules",
   "season": 2026,
-  "updatedAt": "2026-12-22T00:34:49Z",
+  "updatedAt": "2026-12-22T13:59:17Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -3136,9 +3136,9 @@
       "time": "20:15",
       "awayTeam": "NE",
       "homeTeam": "KC",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 23,
+      "homeScore": 20,
+      "completed": true
     },
     {
       "id": "2026_16_HOU_PHI",

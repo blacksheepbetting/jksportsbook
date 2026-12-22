@@ -1,7 +1,7 @@
 {
   "source": "NHL public scoreboard feed",
   "sourceUrl": "https://www.nhl.com/schedule",
-  "updatedAt": "2026-12-21T15:18:44Z",
+  "updatedAt": "2026-12-22T00:34:50Z",
   "games": [
     {
       "id": "2026020585",
@@ -13,10 +13,10 @@
       "commenceAt": "2026-12-21T19:00:00Z",
       "awayTeam": "WSH",
       "homeTeam": "TOR",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 3,
+      "homeScore": 0,
       "live": false,
-      "completed": false
+      "completed": true
     },
     {
       "id": "2026020586",
@@ -30,7 +30,7 @@
       "homeTeam": "FLA",
       "awayScore": null,
       "homeScore": null,
-      "live": false,
+      "live": true,
       "completed": false
     },
     {
@@ -45,7 +45,7 @@
       "homeTeam": "PHI",
       "awayScore": null,
       "homeScore": null,
-      "live": false,
+      "live": true,
       "completed": false
     },
     {

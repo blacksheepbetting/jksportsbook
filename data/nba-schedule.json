@@ -2,7 +2,7 @@
   "source": "NBA public schedule CDN",
   "sourceUrl": "https://www.nba.com/schedule",
   "season": "2026-27",
-  "updatedAt": "2026-12-26T13:01:27Z",
+  "updatedAt": "2026-12-26T21:49:15Z",
   "games": [
     {
       "id": "0022600438",
@@ -13,10 +13,10 @@
       "commenceAt": "2026-12-26T18:00:00Z",
       "awayTeam": "POR",
       "homeTeam": "WAS",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 113,
+      "homeScore": 123,
       "live": false,
-      "completed": false
+      "completed": true
     },
     {
       "id": "0022600439",
@@ -29,7 +29,7 @@
       "homeTeam": "ATL",
       "awayScore": null,
       "homeScore": null,
-      "live": false,
+      "live": true,
       "completed": false
     },
     {

@@ -1,7 +1,7 @@
 {
   "source": "NHL public scoreboard feed",
   "sourceUrl": "https://www.nhl.com/schedule",
-  "updatedAt": "2026-12-27T13:15:43Z",
+  "updatedAt": "2026-12-27T22:15:54Z",
   "games": [
     {
       "id": "2026020612",
@@ -15,7 +15,7 @@
       "homeTeam": "CHI",
       "awayScore": null,
       "homeScore": null,
-      "live": false,
+      "live": true,
       "completed": false
     },
     {
@@ -30,7 +30,7 @@
       "homeTeam": "STL",
       "awayScore": null,
       "homeScore": null,
-      "live": false,
+      "live": true,
       "completed": false
     },
     {

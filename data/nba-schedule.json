@@ -2,7 +2,7 @@
   "source": "NBA public schedule CDN",
   "sourceUrl": "https://www.nba.com/schedule",
   "season": "2026-27",
-  "updatedAt": "2026-12-27T13:15:43Z",
+  "updatedAt": "2026-12-27T22:15:54Z",
   "games": [
     {
       "id": "0022600446",
@@ -15,7 +15,7 @@
       "homeTeam": "HOU",
       "awayScore": null,
       "homeScore": null,
-      "live": false,
+      "live": true,
       "completed": false
     },
     {

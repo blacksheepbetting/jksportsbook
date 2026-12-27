@@ -2,7 +2,7 @@
   "source": "nflverse",
   "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/tag/schedules",
   "season": 2026,
-  "updatedAt": "2026-12-26T21:49:15Z",
+  "updatedAt": "2026-12-27T05:44:32Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -3234,9 +3234,9 @@
       "time": "16:30",
       "awayTeam": "CIN",
       "homeTeam": "IND",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 41,
+      "homeScore": 23,
+      "completed": true
     },
     {
       "id": "2026_16_LAC_MIA",
@@ -3262,9 +3262,9 @@
       "time": "20:00",
       "awayTeam": "WAS",
       "homeTeam": "MIN",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 17,
+      "homeScore": 10,
+      "completed": true
     },
     {
       "id": "2026_16_ARI_NO",

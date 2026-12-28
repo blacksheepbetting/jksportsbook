@@ -1,7 +1,7 @@
 {
   "source": "NHL public scoreboard feed",
   "sourceUrl": "https://www.nhl.com/schedule",
-  "updatedAt": "2026-12-28T06:31:06Z",
+  "updatedAt": "2026-12-28T22:27:59Z",
   "games": [
     {
       "id": "2026020619",
@@ -13,10 +13,10 @@
       "commenceAt": "2026-12-28T19:00:00Z",
       "awayTeam": "VGK",
       "homeTeam": "MIN",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 3,
+      "homeScore": 4,
       "live": false,
-      "completed": false
+      "completed": true
     },
     {
       "id": "2026020620",

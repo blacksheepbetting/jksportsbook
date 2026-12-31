@@ -2,7 +2,7 @@
   "source": "NBA public schedule CDN",
   "sourceUrl": "https://www.nba.com/schedule",
   "season": "2026-27",
-  "updatedAt": "2026-12-31T06:20:33Z",
+  "updatedAt": "2026-12-31T19:50:12Z",
   "games": [
     {
       "id": "0022600477",
@@ -15,7 +15,7 @@
       "homeTeam": "CHA",
       "awayScore": null,
       "homeScore": null,
-      "live": false,
+      "live": true,
       "completed": false
     },
     {

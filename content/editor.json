@@ -3,19 +3,20 @@
     "title": "The JKSPORTSBOOK Podcast",
     "spotifyUrl": "",
     "appleUrl": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=LSQD7gKBnCc",
+    "youtubeUrl": "https://www.youtube.com/watch?v=EIHViakKLdM",
     "episodes": [
       {
-        "id": "current-episode",
-        "title": "NFL Week 14 Podcast",
-        "number": "NFL WEEK 14",
+        "id": "horse-interview",
+        "title": "Behold a Pale Horse",
+        "number": "EXCLUSIVE INTERVIEW",
         "duration": "YouTube",
-        "description": "The JKSPORTSBOOK crew breaks down Week 14 in the NFL.",
-        "videoUrl": "https://www.youtube.com/embed/LSQD7gKBnCc",
-        "thumbnailUrl": "https://i.ytimg.com/vi/LSQD7gKBnCc/hqdefault.jpg",
-        "listenUrl": "https://www.youtube.com/watch?v=LSQD7gKBnCc",
+        "description": "Josh King’s exclusive interview with the most controversial account on X.",
+        "videoUrl": "https://www.youtube.com/embed/EIHViakKLdM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/EIHViakKLdM/hqdefault.jpg",
+        "listenUrl": "https://www.youtube.com/watch?v=EIHViakKLdM",
         "personalityIds": [
-          "ryan-bossart"
+          "the-horse",
+          "josh-king"
         ]
       }
     ]
@@ -145,10 +146,10 @@
     "the-punt-nobody-blames"
   ],
   "featuredVideo": {
-    "youtubeUrl": "https://www.youtube.com/watch?v=EIHViakKLdM",
-    "title": "Behold a Pale Horse",
-    "eyebrow": "A 65-MINUTE EXCLUSIVE",
-    "description": "Josh King’s exclusive interview with the most controversial account on X.",
+    "youtubeUrl": "https://www.youtube.com/watch?v=aOjjw3rav5g",
+    "title": "NFL Week 16 Podcast",
+    "eyebrow": "THE JKSPORTSBOOK PODCAST",
+    "description": "The JKSPORTSBOOK crew breaks down Week 16 in the NFL.",
     "startSeconds": 0
   },
   "columnSeries": {

@@ -2,7 +2,7 @@
   "source": "nflverse",
   "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/tag/schedules",
   "season": 2026,
-  "updatedAt": "2026-12-31T19:50:11Z",
+  "updatedAt": "2027-01-01T06:53:54Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -3374,9 +3374,9 @@
       "time": "20:15",
       "awayTeam": "BAL",
       "homeTeam": "CIN",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false
+      "awayScore": 30,
+      "homeScore": 37,
+      "completed": true
     },
     {
       "id": "2026_17_NO_ATL",
